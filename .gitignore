@@ -1,1 +1,7 @@
 transformer_checkpoint.pth
+en.model
+en.vocab
+english.txt
+hi.model
+hi.vocab
+hindi.txt
